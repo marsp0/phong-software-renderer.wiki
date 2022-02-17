@@ -1,6 +1,6 @@
 I've only tried building it on Debian so I'm pretty sure some changes will be needed to build it on Windows/macOS/other.
 
-### Linux
+## Debian
 
 #### Install dependencies
 
