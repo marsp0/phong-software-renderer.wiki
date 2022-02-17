@@ -1,4 +1,6 @@
-Ive only tested the build on Debian, so I'm not sure if it will work on any other systems.
+I've only tried building it on Debian so I'm pretty sure some changes will be needed to build it on Windows/macOS/other.
+
+### Linux
 
 #### Install dependencies
 
