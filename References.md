@@ -1,3 +1,5 @@
+The order of topics is also the order in which I implemented them.
+
 ### General
 
 - [Scratchapixel](https://www.scratchapixel.com/)
