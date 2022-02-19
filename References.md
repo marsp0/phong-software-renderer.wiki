@@ -111,3 +111,7 @@ The order of topics is also the order in which I implemented them.
 
 - [Backface Culling](https://en.wikipedia.org/wiki/Back-face_culling)
 - [Frustum Culling](https://learnopengl.com/Guest-Articles/2021/Scene/Frustum-Culling)
+
+### Gouraud shading
+- [Wikipedia](https://en.wikipedia.org/wiki/Gouraud_shading)
+- [Computer display of curved surfaces - Henri Gouraud](http://content.lib.utah.edu/cdm/ref/collection/uspace/id/4477)
