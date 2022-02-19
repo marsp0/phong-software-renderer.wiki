@@ -115,3 +115,7 @@ The order of topics is also the order in which I implemented them.
 ### Gouraud shading
 - [Wikipedia](https://en.wikipedia.org/wiki/Gouraud_shading)
 - [Computer display of curved surfaces - Henri Gouraud](http://content.lib.utah.edu/cdm/ref/collection/uspace/id/4477)
+
+### Phong reflection model
+- [Wikipedia](https://en.wikipedia.org/wiki/Phong_reflection_model)
+- [Illumination for computer generated pictures - Bui Tuong Phong](http://www.cs.northwestern.edu/~ago820/cs395/Papers/Phong_1975.pdf)
