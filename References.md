@@ -112,10 +112,14 @@ The order of topics is also the order in which I implemented them.
 - [Backface Culling](https://en.wikipedia.org/wiki/Back-face_culling)
 - [Frustum Culling](https://learnopengl.com/Guest-Articles/2021/Scene/Frustum-Culling)
 
+### Shading
+- [Scratchapixel - Light Simulator](https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/light-simulator)
+- [Scratchapixel - Light Transport](https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/introduction-light-transport)
+- [Scratchapixel - Shading introduction](https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/introduction-shading)
+
 ### Gouraud shading
 - [Wikipedia](https://en.wikipedia.org/wiki/Gouraud_shading)
 - [Computer display of curved surfaces - Henri Gouraud](http://content.lib.utah.edu/cdm/ref/collection/uspace/id/4477)
-- [Scratchapixel - Light Simulator](https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/light-simulator)
 
 ### Phong reflection model
 - [Wikipedia](https://en.wikipedia.org/wiki/Phong_reflection_model)
