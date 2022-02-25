@@ -116,6 +116,7 @@ The order of topics is also the order in which I implemented them.
 - [Scratchapixel - Light Simulator](https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/light-simulator)
 - [Scratchapixel - Light Transport](https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/introduction-light-transport)
 - [Scratchapixel - Shading introduction](https://www.scratchapixel.com/lessons/3d-basic-rendering/rendering-3d-scene-overview/introduction-shading)
+- [Scratchapixel - Mathematics of Shading](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/mathematics-of-shading/mathematics-of-shading)
 
 ### Gouraud shading
 - [Wikipedia](https://en.wikipedia.org/wiki/Gouraud_shading)
