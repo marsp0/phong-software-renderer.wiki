@@ -119,6 +119,7 @@ The order of topics is also the order in which I implemented them.
 - [Scratchapixel - Mathematics of Shading](https://www.scratchapixel.com/lessons/mathematics-physics-for-computer-graphics/mathematics-of-shading/mathematics-of-shading)
 - [Scratchapixel - Intro to Shading](https://www.scratchapixel.com/lessons/3d-basic-rendering/introduction-to-shading)
 - [Spherical Coordinates](https://mathinsight.org/spherical_coordinates)
+- Lighting and Shading Chapter from **Mathematics for 3D Game Programming and Computer Graphics**
 
 ### Gouraud shading
 - [Wikipedia](https://en.wikipedia.org/wiki/Gouraud_shading)
