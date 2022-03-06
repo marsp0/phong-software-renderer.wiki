@@ -128,3 +128,7 @@ The order of topics is also the order in which I implemented them.
 ### Phong reflection model
 - [Wikipedia](https://en.wikipedia.org/wiki/Phong_reflection_model)
 - [Illumination for computer generated pictures - Bui Tuong Phong](http://www.cs.northwestern.edu/~ago820/cs395/Papers/Phong_1975.pdf)
+
+### Phong shading
+- [Wikipedia](https://en.wikipedia.org/wiki/Phong_shading)
+
