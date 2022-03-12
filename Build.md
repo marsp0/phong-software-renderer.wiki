@@ -8,10 +8,19 @@ I've only tried building it on Debian so I'm pretty sure some changes will be ne
 
 #### Build
 
+Pass the `shader` and `reflection` parameters to the `make` command to indicate the desired options.
+
+Shader options
+- gouraud
+- phong
+
+Reflection options
+- phong
+
 ```
 git clone https://github.com/marsp0/software-renderer
 cd software-renderer
 mkdir out
-make
+make shader=gouraud reflection=phong
 ./out/renderer
 ```
