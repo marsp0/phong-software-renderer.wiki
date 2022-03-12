@@ -134,3 +134,4 @@ The order of topics is also the order in which I implemented them.
 
 ### BRDF
 - [Deriving Lambertian BRDF from first principles](https://sakibsaikia.github.io/graphics/2019/09/10/Deriving-Lambertian-BRDF-From-First-Principles.html)
+    - contains solid angle integral derivation
