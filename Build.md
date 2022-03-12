@@ -2,11 +2,11 @@ I've only tried building it on Debian so I'm pretty sure some changes will be ne
 
 ## Debian
 
-#### Install dependencies
+### 1. Install dependencies
 
 `sudo apt install libsdl2-dev`
 
-#### Build
+### 2. Compile and run
 
 Pass the `shader` and `reflection` parameters to the `make` command to indicate the desired options.
 
