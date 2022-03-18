@@ -138,3 +138,5 @@ The order of topics is also the order in which I implemented them.
 - [PBR - LearnOpenGL](https://learnopengl.com/PBR/Theory)
 - Chapters 26, 27, 29 from **Computer Graphics Principles and Practice**
 - Chapters 20, 21, 25 from **Fundamentals of Computer Graphics**
+- Physically Based Shading at Disney paper
+- Real Shading in Unreal Engine 4 paper
