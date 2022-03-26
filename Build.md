@@ -13,9 +13,11 @@ Pass the `shader` and `reflection` parameters to the `make` command to indicate 
 Shader options
 - gouraud
 - phong
+- pbr
 
 Reflection options
-- phong
+- phong - applicable to Phong and Gouraud shaders
+- blinn - applicable to Phong and Gouraud shaders
 
 ```
 git clone https://github.com/marsp0/software-renderer
