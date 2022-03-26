@@ -140,3 +140,7 @@ The order of topics is also the order in which I implemented them.
 - Chapters 20, 21, 25 from **Fundamentals of Computer Graphics**
 - Physically Based Shading at Disney paper
 - Real Shading in Unreal Engine 4 paper
+
+### Normal Mapping
+- [LearnOpenGL article on normal Mapping](https://learnopengl.com/Advanced-Lighting/Normal-Mapping)
+- Chapter 7.8 (Bump Mapping) from **Mathematics for 3D Game Programming and Computer Graphics**
